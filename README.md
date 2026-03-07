@@ -1,6 +1,6 @@
 # Chupacabra Music Festival Landing Page
 
-This project is a high-fidelity landing page for a fictional music festival in San Antonio, Texas. The primary focus of this assignment was mastering advanced CSS techniques to create depth and visual interest without relying on heavy image assets.
+This project is a landing page for a fictional music festival in San Antonio, Texas. The primary focus of this assignment was mastering advanced CSS techniques to create depth and visual interest without relying on heavy image assets.
 
 ### 🚀 Key Features
 - **3D CSS Cube:** Engineered a 3D receding cube effect using `perspective`, `rotate`, and `translate3d` on nested `div` elements.
